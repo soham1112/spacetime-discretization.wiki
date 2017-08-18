@@ -1,4 +1,4 @@
-# Project Updates
+# Project Update
 To solve a scalar wave equation using space-time discretization of the action.
 
 ## Laplace Equation
@@ -6,14 +6,19 @@ To test the implementation of the integration matrix, and then the boundary proj
 
 Used two different methods to implement BCs:
 > BCs used (1, 0, 1, 0) for (L, T, R, B) edges in both cases
-1. Lagrange multipliers
 
-The solution looks like something I'd expect. Haven't computed the error
+### Lagrange multipliers
 
+![Solution](https://github.com/soham1112/spacetime-discretization/blob/master/output/laplace_solution_3.png)
 
 ![Eigen Values](https://github.com/soham1112/spacetime-discretization/blob/master/output/laplace_eigen_values.png)
 
-2. Boundary projection operator
+### Boundary projection operator
+
+Here's the solution which looks very wrong:
+![Solution](https://github.com/soham1112/spacetime-discretization/blob/master/output/laplace_solution_proj_2.png)
+
+![Eigen Values](https://github.com/soham1112/spacetime-discretization/blob/master/output/laplace_eigen_values_proj.png)
 
 ## Scalar wave equation
 
